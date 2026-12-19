@@ -4,6 +4,8 @@ Render self-contained HTML previews directly in OpenUI replies with `Html(html)`
 Use multiple previews in a `Stack`, inside a `Card`, or in separate tabs.
 Each preview has its own CSS and JavaScript environment. Interactions stay local.
 
+![Interactive solar system in an OpenChamber reply, with an orbital speed slider set to 0.9×](docs/solar-system.png)
+
 ## Install
 
 Requires OpenChamber 2.11.0 or later with extension block support.
