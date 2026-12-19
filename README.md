@@ -7,8 +7,15 @@ Each preview has its own CSS and JavaScript environment. Interactions stay local
 ## Install
 
 Requires OpenChamber 2.11.0 or later with extension block support.
-In **Settings → Extensions → Add**, select this folder. The compiled `main.js`
-is included, so you can install the extension without building it.
+In **Settings → Extensions**, paste the repository URL and select **Add**:
+
+```text
+https://github.com/UnOrdinary95/openchamber-inline-html
+```
+
+Git installs support updates from OpenChamber. You can also select a local
+folder or the ZIP attached to a [release](https://github.com/UnOrdinary95/openchamber-inline-html/releases).
+The compiled `main.js` is included, so no build tools are required.
 
 If your OpenChamber build already reserves `Html`, use the development package
 described below and replace `Html` with `InlineHtml` in the examples.
@@ -54,3 +61,7 @@ name `InlineHtml`. Both packages use the same extension ID. Install one at a tim
 Keep `dev-preview/` while using it as a folder install.
 
 [OpenChamber extension documentation](https://docs.openchamber.dev/sdk/)
+
+## License
+
+[MIT](LICENSE)
