@@ -1,0 +1,35 @@
+{
+  "name": "openchamber-inline-html",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src.js --bundle --platform=browser --format=iife --minify --outfile=main.js",
+    "dev:package": "pnpm build && node dev-package.js"
+  },
+  "devDependencies": {
+    "@openchamber/sdk": "2.11.0",
+    "esbuild": "^0.28.2"
+  },
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": {
+      "openchamber": ">=2.11.0"
+    },
+    "id": "inline-html",
+    "name": "Inline HTML",
+    "icon": "window",
+    "contributes": {
+      "blocks": [
+        {
+          "name": "Html",
+          "description": "Inline UI preview. Pass self-contained HTML, CSS and local JS. No network or answers. Use fluid widths.",
+          "args": [
+            "html"
+          ],
+          "entry": "index.html"
+        }
+      ]
+    }
+  }
+}

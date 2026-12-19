@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild@0.28.2: true
+
+minimumReleaseAgeExclude:
+  - '@openchamber/sdk@2.11.0'
